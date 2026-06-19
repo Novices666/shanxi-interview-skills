@@ -1,0 +1,4 @@
+interface:
+  display_name: "山西面试教练"
+  short_description: "专注山西公职面试的出题、引导、示范作答、评分与训练复盘"
+  default_prompt: "Use $shanxi-interview to run a localized Shanxi public-sector interview practice session."
